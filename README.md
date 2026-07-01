@@ -31,12 +31,12 @@ graph TD
 ### 1. App Engine Successful Deployment
 Below is the successful deployment process and traffic split configuration using the Google Cloud CLI (`gcloud app deploy`):
 
-![App Engine Deployment](screenshots/deployment.png)
+<img width="1896" height="797" alt="Screenshot 2026-06-25 185811" src="https://github.com/user-attachments/assets/e8738022-3546-451f-8bec-3add1e3fe465" />
 
 ### 2. Conversational Chatbot UI
 Here is the live glassmorphic chatbot interface handling student housing and tuition inquiries:
 
-![Chatbot UI Demo](screenshots/demo.png)
+<img width="1917" height="868" alt="Screenshot 2026-06-25 184535" src="https://github.com/user-attachments/assets/cb61c57b-6272-4952-8dbb-19ad38153720" />
 
 ---
 
